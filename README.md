@@ -27,7 +27,7 @@
 path('', index, name='index') 
 ```
 
-![Tela Inicial](imagens/index.png)
+![Tela Inicial](imagens/index.PNG)
 
 ### Tela de Listagem
 
@@ -35,7 +35,7 @@ path('', index, name='index')
 path('alunos/', AlunoListView.as_view(), name='aluno_listar')
 ```
 
-![Tela de Listagem](imagens/listar.png)
+![Tela de Listagem](imagens/listar.PNG)
 
 ### Tela de Detalhamento
 
@@ -43,7 +43,7 @@ path('alunos/', AlunoListView.as_view(), name='aluno_listar')
 path('alunos/<int:pk>/', AlunoDetailView.as_view(), name='aluno_detalhar')
 ```
 
-![Tela de Detalhamento](imagens/detalhar.png)
+![Tela de Detalhamento](imagens/detalhar.PNG)
 
 ### Tela de Cadastro
 
@@ -51,7 +51,7 @@ path('alunos/<int:pk>/', AlunoDetailView.as_view(), name='aluno_detalhar')
 path('alunos/novo/', AlunoCreateView.as_view(), name='aluno_criar')
 ```
 
-![Tela de Cadastro](imagens/criar.png)
+![Tela de Cadastro](imagens/criar.PNG)
 
 ### Tela de Edição
 
@@ -59,7 +59,7 @@ path('alunos/novo/', AlunoCreateView.as_view(), name='aluno_criar')
 path('alunos/<int:pk>/editar/', AlunoUpdateView.as_view(), name='aluno_editar')
 ```
 
-![Tela de Edição](imagens/editar.png)
+![Tela de Edição](imagens/editar.PNG)
 
 ### Tela de Confirmação de Deleção
 
@@ -67,4 +67,4 @@ path('alunos/<int:pk>/editar/', AlunoUpdateView.as_view(), name='aluno_editar')
 path('alunos/<int:pk>/remover/', AlunoDeleteView.as_view(), name='aluno_remover')
 ```
 
-![Tela de Confirmação de Deleção](imagens/deletar.png)
+![Tela de Confirmação de Deleção](imagens/deletar.PNG)
