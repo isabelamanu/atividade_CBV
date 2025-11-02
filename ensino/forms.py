@@ -1,0 +1,44 @@
+from django.forms import ModelForm
+from django import forms
+from .models import Aluno,Cidade,Professor
+
+class AlunoForm(ModelForm):
+
+    class Meta:
+        model = Aluno
+        fields = '__all__'
+        widgets = {
+            'nome_aluno' : forms.TextInput(attrs={'class': 'form-control' }),
+            'endereco' : forms.TextInput(attrs={'class': 'form-control' }),
+            'email' : forms.EmailInput(attrs={'class': 'form-control' }),
+            'cidade': forms.Select(attrs={'class': 'form-control' }),
+            'curso': forms.Select(attrs={'class': 'form-control' }),
+            'foto': forms.FileInput(attrs={'class': 'form-control'}),
+        }
+
+class CidadeForm(ModelForm):
+
+    class Meta:
+        model = Cidade
+        fields = '__all__'
+        widgets = {
+            'nome': forms.TextInput(attrs={'class': 'form-control'}),
+            'sigla_estado': forms.TextInput(attrs={'class': 'form-control'}),
+        }
+
+class ProfessorForm(ModelForm):
+
+    class Meta:
+        model = Professor
+        fields = '__all__'
+        widgets = {
+            'nome': forms.TextInput(attrs={'class': 'form-control'}),
+            'cpf': forms.TextInput(attrs={'class': 'form-control'}),
+            'email': forms.EmailInput(attrs={'class': 'form-control'}),
+            'telefone': forms.TextInput(attrs={'class': 'form-control'}),
+            'data_nascimento': forms.DateInput(attrs={'class': 'form-control'}),
+            'especialidade': forms.TextInput(attrs={'class': 'form-control'}),
+            'salario': forms.NumberInput(attrs={'class': 'form-control'}),
+            'data_contratacao': forms.DateInput(attrs={'class': 'form-control'}),
+            'ativo': forms.CheckboxInput(attrs={'class': 'form-control'}),
+        }
